@@ -17,7 +17,7 @@ public class Main {
 
         while (true) {
 
-            System.out.println("\n===== NEO BANK =====");
+            System.out.println("\n===== NEO BANK SYSTEM =====");
 
             System.out.println("1. Register");
 
